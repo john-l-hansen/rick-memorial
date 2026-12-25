@@ -24,8 +24,28 @@ export default function MemorialPage() {
 
       <main id="main-content" tabIndex={-1} className="flex-1 pt-20 sm:pt-24 pb-16 px-3 sm:px-6 outline-none">
         <div className="max-w-4xl mx-auto space-y-12 sm:space-y-16">
-          {/* Main Flyer Framed Card */}
-          <div className="print-page bg-white border border-brand-300 shadow-warm rounded-sm sm:rounded-md p-6 sm:p-12 md:p-16 relative">
+          <div className="space-y-6">
+            {/* Post-Memorial Soft Linen Banner */}
+            <aside
+              aria-label="Memorial update"
+              className="no-print bg-brand-100/80 border border-brand-200 rounded-md px-5 py-3.5 text-center shadow-xs"
+            >
+              <p className="font-serif text-sm sm:text-base text-brand-900 leading-relaxed">
+                <span className="italic">
+                  Rick’s Celebration of Life was held on November 7, 2026 — thank you to everyone
+                  who attended and shared in his memory.
+                </span>{" "}
+                <a
+                  href="#memories"
+                  className="font-sans text-xs font-semibold uppercase tracking-wider text-brand-800 hover:text-brand-950 underline underline-offset-4 ml-1 whitespace-nowrap focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 rounded px-1"
+                >
+                  Visit the Memory Book &rarr;
+                </a>
+              </p>
+            </aside>
+
+            {/* Main Flyer Framed Card */}
+            <div className="print-page bg-white border border-brand-300 shadow-warm rounded-sm sm:rounded-md p-6 sm:p-12 md:p-16 relative">
             {/* Elegant Inner Border matching the flyer */}
             <div className="absolute inset-2 sm:inset-3 border border-brand-200 pointer-events-none rounded-xs" />
 
@@ -110,6 +130,7 @@ export default function MemorialPage() {
                   Print / Save Memorial Flyer
                 </button>
               </div>
+            </div>
             </div>
           </div>
 
