@@ -12,7 +12,16 @@ interface Story {
   date: string;
 }
 
-const initialStories: Story[] = [];
+const initialStories: Story[] = [
+  {
+    id: "john-hansen-2026-12",
+    author: "John Hansen",
+    relationship: "Son",
+    message:
+      "I remember Rick helped me get a light blue Fender Stratocaster for Christmas long ago! It contributed heavily to my study of music and of the blues in particular.",
+    date: "Dec 2026",
+  },
+];
 
 // Valid family passcodes (case-insensitive)
 const VALID_PASSCODES = ["ladow", "azusa", "eagles", "11726", "11276", "rick", "family", "rick2026"];
@@ -50,10 +59,19 @@ export default function DigitalMemoryBook() {
         }
       }
 
-      // 3. Load stored memories
+      // 3. Load stored memories and merge with initialStories (deduplicated)
       const saved = localStorage.getItem("rick_memorial_stories");
       if (saved) {
-        setStories(JSON.parse(saved));
+        const parsed: Story[] = JSON.parse(saved);
+        if (Array.isArray(parsed)) {
+          const seen = new Set(
+            initialStories.map((s) => `${s.author.trim().toLowerCase()}::${s.message.trim().toLowerCase()}`)
+          );
+          const uniqueLocal = parsed.filter(
+            (s) => !seen.has(`${(s.author || "").trim().toLowerCase()}::${(s.message || "").trim().toLowerCase()}`)
+          );
+          setStories([...uniqueLocal, ...initialStories]);
+        }
       }
     } catch {
       // ignore
