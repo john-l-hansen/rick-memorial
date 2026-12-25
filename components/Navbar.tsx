@@ -61,7 +61,7 @@ export default function Navbar() {
             className="hover:text-brand-950 transition-colors flex items-center gap-1.5 font-medium rounded py-1 px-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700"
           >
             <Calendar className="w-3.5 h-3.5 text-brand-600" aria-hidden="true" />
-            Service Details
+            Celebration of Life
           </a>
           <a
             href="#memories"
