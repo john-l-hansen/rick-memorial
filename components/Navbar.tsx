@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useState, useEffect, useRef } from "react";
-import { Calendar, MessageSquare, Mail } from "lucide-react";
+import { Calendar, MessageSquare } from "lucide-react";
 
 export default function Navbar() {
   const [scrolled, setScrolled] = useState(false);
@@ -65,17 +65,10 @@ export default function Navbar() {
           </a>
           <a
             href="#memories"
-            className="hover:text-brand-950 transition-colors flex items-center gap-1.5 font-medium rounded py-1 px-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700"
-          >
-            <MessageSquare className="w-3.5 h-3.5 text-brand-600" aria-hidden="true" />
-            Share a Memory
-          </a>
-          <a
-            href="#rsvp"
             className="px-4 py-2 bg-brand-900 text-brand-50 rounded text-xs font-semibold uppercase tracking-wider hover:bg-brand-950 transition-colors shadow-sm flex items-center gap-1.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 focus-visible:ring-offset-2"
           >
-            <Mail className="w-3.5 h-3.5" aria-hidden="true" />
-            RSVP
+            <MessageSquare className="w-3.5 h-3.5" aria-hidden="true" />
+            Share a Memory
           </a>
         </nav>
       </div>

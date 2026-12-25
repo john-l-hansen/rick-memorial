@@ -90,17 +90,12 @@ export default function MemorialPage() {
                 </p>
               </div>
 
-              {/* RSVP Callout */}
-              <div className="pt-4 pb-2">
-                <p className="font-serif italic text-brand-700 text-sm sm:text-base mb-1">
-                  Kindly RSVP by November 1, 2026 if you plan on joining us:
+              {/* Post-Memorial Thank You Note */}
+              <div className="pt-4 pb-2 max-w-md mx-auto">
+                <p className="font-serif italic text-brand-800 text-sm sm:text-base leading-relaxed">
+                  Thank you to everyone who joined us on November 7, 2026 to celebrate Rick’s life
+                  and share in his memory.
                 </p>
-                <a
-                  href="mailto:ricksmemorialtribute11726@gmail.com?subject=RSVP%20for%20Rick's%20Memorial"
-                  className="font-serif text-base sm:text-xl text-brand-950 underline hover:text-brand-700 transition-colors font-medium break-all focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-700 focus-visible:ring-offset-2 rounded"
-                >
-                  ricksmemorialtribute11726@gmail.com
-                </a>
               </div>
 
               {/* Print Flyer Utility Button */}
