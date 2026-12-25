@@ -21,6 +21,29 @@ const initialStories: Story[] = [
       "I remember Rick helped me get a light blue Fender Stratocaster for Christmas long ago! It contributed heavily to my study of music and of the blues in particular.",
     date: "Dec 2026",
   },
+  {
+    id: "matthew-roth-2026-11",
+    author: "Matthew Roth",
+    relationship: "Friend",
+    message: "Rick got me my first taxable job!",
+    date: "Nov 2026",
+  },
+  {
+    id: "bill-butrum-2026-10",
+    author: "Bill Butrum",
+    relationship: "Lifelong friend",
+    message:
+      "When I first moved to El Monte, Rick reached out and made a friend of me. Rick was an easy going guy and a great friend. What I admired most was his intellect. We'd get into debates sometimes and I'd give up and say you win and we both would just laugh. It hurts to lose a good friend like him. I love you Lud. RIP Brother",
+    date: "Oct 2026",
+  },
+  {
+    id: "kristina-2026-10",
+    author: "Kristina",
+    relationship: "Niece",
+    message:
+      "One of my biggest memories of Uncle Ricky was when all of us were still really little, he took us all to a toy store and said we could each spend $25 on something. I'd never had such a generous offer/gift in my life (this was like 30 years ago), and I couldn't even decide on something because there were just too many options. It felt like I could buy the whole store. I finally chose a doll, and when we were checking out, Uncle Ricky saw I liked a little pink bear with candy at the front. He grabbed it and said I hadn't spent my full $25, so I could have that too. Still a highlight in my childhood of biggest present ever.",
+    date: "Oct 2026",
+  },
 ];
 
 // Valid family passcodes (case-insensitive)
